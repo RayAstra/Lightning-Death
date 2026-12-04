@@ -60,9 +60,11 @@ Before opening an issue:
 2. Make sure your server is running a supported, tested Minecraft version.
 3. Include useful details so the problem can be understood and reproduced.
 
-- **[Report a bug](https://github.com/RayAstra/Lightning-Death/issues/new?labels=bug&template=bug_report.md)** — report unexpected behaviour or a confirmed problem.
-- **[Request support](https://github.com/RayAstra/Lightning-Death/issues/new?labels=support)** — ask for help with installation or usage.
-- **[Suggest an idea](https://github.com/RayAstra/Lightning-Death/issues/new?labels=enhancement)** — propose an improvement related to the plugin's purpose.
+- **[Report a bug](https://github.com/RayAstra/Lightning-Death/issues/new?template=bug_report.yml)** — report unexpected behaviour or a confirmed problem.
+- **[Request support](https://github.com/RayAstra/Lightning-Death/issues/new?template=support.yml)** — ask for help with installation or usage.
+- **[Suggest an idea](https://github.com/RayAstra/Lightning-Death/issues/new?template=feature_request.yml)** — propose an improvement related to the plugin's purpose.
+
+For more details, see [SUPPORT.md](SUPPORT.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Please do not post server IPs, passwords, access tokens, or other private information in issues.
 
