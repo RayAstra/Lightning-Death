@@ -1,0 +1,71 @@
+name: Bug report
+description: Report a reproducible problem with Lightning Death.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please check existing issues first and do not include private server information.
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Lightning Death version
+      description: Which plugin version are you using?
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      description: Include the exact server version.
+      placeholder: "26.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: server-software
+    attributes:
+      label: Server software
+      options:
+        - Paper
+        - Spigot
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly.
+      placeholder: Tell us what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the issue.
+      placeholder: |
+        1. Install the plugin
+        2. Start the server
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste only relevant, redacted log excerpts. Remove IPs, tokens, usernames, and other private information.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that a similar issue has not already been reported.
+          required: true
+        - label: I have removed private or sensitive information from this report.
+          required: true
